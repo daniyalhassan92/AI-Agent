@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Model files (large)
+models/
+*.bin
+*.gguf
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
